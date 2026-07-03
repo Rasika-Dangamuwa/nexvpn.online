@@ -1,0 +1,21 @@
+# /etc/systemd/system/nexvpn-api.service
+[Unit]
+Description=NexVPN Dart API Server
+After=network.target postgresql.service
+Wants=postgresql.service
+
+[Service]
+Type=simple
+User=nexvpn
+Group=nexvpn
+WorkingDirectory=/opt/nexvpn/backend
+ExecStart=/usr/bin/dart run bin/server.dart
+EnvironmentFile=/opt/nexvpn/backend/.env
+Restart=on-failure
+RestartSec=5
+StandardOutput=journal
+StandardError=journal
+SyslogIdentifier=nexvpn-api
+
+[Install]
+WantedBy=multi-user.target

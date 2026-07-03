@@ -1,0 +1,64 @@
+name: nexvpn_frontend
+description: NexVPN client & admin web application
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Routing
+  go_router: ^14.0.0
+
+  # State management
+  flutter_riverpod: ^2.5.0
+
+  # HTTP
+  dio: ^5.4.0
+
+  # Token storage
+  flutter_secure_storage: ^9.0.0
+
+  # QR code display
+  qr_flutter: ^4.1.0
+
+  # Date formatting
+  intl: ^0.19.0
+
+  # Charts (admin)
+  fl_chart: ^0.68.0
+
+  # URL launcher
+  url_launcher: ^6.3.0
+
+  # File download helper for web
+  universal_html: ^2.2.4
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  fonts:
+    - family: Syne
+      fonts:
+        - asset: assets/fonts/Syne-Regular.ttf
+        - asset: assets/fonts/Syne-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Syne-Bold.ttf
+          weight: 700
+        - asset: assets/fonts/Syne-ExtraBold.ttf
+          weight: 800
+    - family: Inter
+      fonts:
+        - asset: assets/fonts/Inter-Regular.ttf
+        - asset: assets/fonts/Inter-Medium.ttf
+          weight: 500
+        - asset: assets/fonts/Inter-SemiBold.ttf
+          weight: 600

@@ -1,0 +1,36 @@
+# Credentials & secrets — never commit these
+*.txt
+**/.env
+**/.env.*
+
+# Flutter build output
+frontend/build/
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+
+# Dart/Flutter cache
+**/.pub-cache/
+**/.pub/
+
+# Backend compiled artifacts
+backend/.dart_tool/
+backend/build/
+
+# Claude Code internal
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# SSH keys
+**/*.pem
+**/*.key
+**/id_rsa*
+**/nexvpn_droplet*

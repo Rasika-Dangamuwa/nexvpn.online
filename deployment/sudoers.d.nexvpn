@@ -1,0 +1,6 @@
+# /etc/sudoers.d/nexvpn
+# Allows the nexvpn user (Dart backend) to write the Xray config and restart the service.
+# Install: sudo cp sudoers.d.nexvpn /etc/sudoers.d/nexvpn && sudo chmod 440 /etc/sudoers.d/nexvpn
+
+nexvpn ALL=(ALL) NOPASSWD: /bin/cp /tmp/xray_config_new.json /usr/local/etc/xray/config.json
+nexvpn ALL=(ALL) NOPASSWD: /bin/systemctl restart xray
